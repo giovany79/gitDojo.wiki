@@ -1,1 +1,1 @@
-![](https://github.com/hbons/git-cheat-sheet)
+![Git Cheat](https://github.com/hbons/git-cheat-sheet)
